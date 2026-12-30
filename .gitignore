@@ -1,0 +1,9 @@
+node_modules/
+/artifacts/
+*.token.txt
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

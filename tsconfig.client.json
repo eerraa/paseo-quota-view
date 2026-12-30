@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "react"
+    ],
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "index.client.tsx",
+    "client",
+    "shared"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "quota-view",
+  "name": "Quota View",
+  "description": "Quota View의 Claude, Codex 구독 잔여량과 OpenAI API 비용을 Paseo 사용량 화면과 사이드바에 표시합니다.",
+  "requirements": { "paseo": ">=0.23.0" }
+}
